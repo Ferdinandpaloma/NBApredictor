@@ -1,16 +1,5 @@
 [
   {
-    "game_id": "0022600297",
-    "date": "2026-11-28",
-    "home": "WAS",
-    "away": "ORL",
-    "home_elo": 1338.6,
-    "away_elo": 1490.1,
-    "home_win_prob": 0.3667,
-    "away_win_prob": 0.6333,
-    "home_spread": 3.4
-  },
-  {
     "game_id": "0022600298",
     "date": "2026-11-28",
     "home": "CHA",
