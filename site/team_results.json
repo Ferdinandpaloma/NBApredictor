@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-11-28T23:07:23Z",
+  "built_at": "2026-11-29T17:00:15Z",
   "season": "2026-27",
   "record": {
-    "n": 281,
-    "correct": 188,
-    "hit": 0.669,
-    "avg_p": 0.6819,
+    "n": 286,
+    "correct": 191,
+    "hit": 0.6678,
+    "avg_p": 0.6818,
     "by_conf": [
       {
         "lo": 0.5,
@@ -18,18 +18,18 @@
       {
         "lo": 0.6,
         "hi": 0.7,
-        "n": 90,
-        "correct": 52,
-        "hit": 0.5778,
-        "avg_p": 0.6515
+        "n": 93,
+        "correct": 55,
+        "hit": 0.5914,
+        "avg_p": 0.6507
       },
       {
         "lo": 0.7,
         "hi": 0.8,
-        "n": 73,
+        "n": 75,
         "correct": 52,
-        "hit": 0.7123,
-        "avg_p": 0.7487
+        "hit": 0.6933,
+        "avg_p": 0.749
       },
       {
         "lo": 0.8,
@@ -42,6 +42,76 @@
     ]
   },
   "games": [
+    {
+      "game_id": "0022600301",
+      "date": "2026-11-28",
+      "season": "2026-27",
+      "home": "HOU",
+      "away": "PHI",
+      "home_pts": 131,
+      "away_pts": 93,
+      "home_spread": -2.8,
+      "pick": "HOU",
+      "p": 0.6098,
+      "winner": "HOU",
+      "correct": true
+    },
+    {
+      "game_id": "0022600300",
+      "date": "2026-11-28",
+      "season": "2026-27",
+      "home": "MIL",
+      "away": "OKC",
+      "home_pts": 119,
+      "away_pts": 111,
+      "home_spread": 8.5,
+      "pick": "OKC",
+      "p": 0.7984,
+      "winner": "MIL",
+      "correct": false
+    },
+    {
+      "game_id": "0022600299",
+      "date": "2026-11-28",
+      "season": "2026-27",
+      "home": "CHI",
+      "away": "IND",
+      "home_pts": 108,
+      "away_pts": 107,
+      "home_spread": -3.4,
+      "pick": "CHI",
+      "p": 0.6351,
+      "winner": "CHI",
+      "correct": true
+    },
+    {
+      "game_id": "0022600298",
+      "date": "2026-11-28",
+      "season": "2026-27",
+      "home": "CHA",
+      "away": "BKN",
+      "home_pts": 116,
+      "away_pts": 118,
+      "home_spread": -5.8,
+      "pick": "CHA",
+      "p": 0.7171,
+      "winner": "BKN",
+      "correct": false
+    },
+    {
+      "game_id": "0022600297",
+      "date": "2026-11-28",
+      "season": "2026-27",
+      "home": "WAS",
+      "away": "ORL",
+      "home_pts": 91,
+      "away_pts": 116,
+      "home_spread": 3.4,
+      "pick": "ORL",
+      "p": 0.6333,
+      "winner": "ORL",
+      "correct": true
+    },
     {
       "game_id": "0022600074",
       "date": "2026-11-27",
