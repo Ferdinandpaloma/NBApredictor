@@ -1,47 +1,145 @@
 {
-  "built_at": "2026-11-30T23:00:05Z",
+  "built_at": "2026-12-01T23:00:08Z",
   "season": "2026-27",
   "record": {
-    "n": 296,
-    "correct": 196,
-    "hit": 0.6622,
-    "avg_p": 0.6813,
+    "n": 303,
+    "correct": 202,
+    "hit": 0.6667,
+    "avg_p": 0.6811,
     "by_conf": [
       {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 77,
-        "correct": 45,
-        "hit": 0.5844,
+        "n": 79,
+        "correct": 47,
+        "hit": 0.5949,
         "avg_p": 0.5522
       },
       {
         "lo": 0.6,
         "hi": 0.7,
-        "n": 96,
-        "correct": 57,
-        "hit": 0.5938,
-        "avg_p": 0.6509
+        "n": 99,
+        "correct": 60,
+        "hit": 0.6061,
+        "avg_p": 0.6511
       },
       {
         "lo": 0.7,
         "hi": 0.8,
-        "n": 78,
-        "correct": 53,
-        "hit": 0.6795,
-        "avg_p": 0.7487
+        "n": 79,
+        "correct": 54,
+        "hit": 0.6835,
+        "avg_p": 0.749
       },
       {
         "lo": 0.8,
         "hi": 1.0,
-        "n": 45,
+        "n": 46,
         "correct": 41,
-        "hit": 0.9111,
-        "avg_p": 0.8499
+        "hit": 0.8913,
+        "avg_p": 0.8502
       }
     ]
   },
   "games": [
+    {
+      "game_id": "0022600318",
+      "date": "2026-11-30",
+      "season": "2026-27",
+      "home": "SAC",
+      "away": "NOP",
+      "home_pts": 105,
+      "away_pts": 113,
+      "home_spread": 0.3,
+      "pick": "NOP",
+      "p": 0.5109,
+      "winner": "NOP",
+      "correct": true
+    },
+    {
+      "game_id": "0022600317",
+      "date": "2026-11-30",
+      "season": "2026-27",
+      "home": "MIL",
+      "away": "SAS",
+      "home_pts": 132,
+      "away_pts": 125,
+      "home_spread": 11.5,
+      "pick": "SAS",
+      "p": 0.8642,
+      "winner": "MIL",
+      "correct": false
+    },
+    {
+      "game_id": "0022600316",
+      "date": "2026-11-30",
+      "season": "2026-27",
+      "home": "DAL",
+      "away": "BOS",
+      "home_pts": 101,
+      "away_pts": 125,
+      "home_spread": 2.9,
+      "pick": "BOS",
+      "p": 0.6143,
+      "winner": "BOS",
+      "correct": true
+    },
+    {
+      "game_id": "0022600315",
+      "date": "2026-11-30",
+      "season": "2026-27",
+      "home": "HOU",
+      "away": "LAL",
+      "home_pts": 110,
+      "away_pts": 105,
+      "home_spread": -2.2,
+      "pick": "HOU",
+      "p": 0.5872,
+      "winner": "HOU",
+      "correct": true
+    },
+    {
+      "game_id": "0022600314",
+      "date": "2026-11-30",
+      "season": "2026-27",
+      "home": "BKN",
+      "away": "OKC",
+      "home_pts": 101,
+      "away_pts": 109,
+      "home_spread": 7.6,
+      "pick": "OKC",
+      "p": 0.772,
+      "winner": "OKC",
+      "correct": true
+    },
+    {
+      "game_id": "0022600313",
+      "date": "2026-11-30",
+      "season": "2026-27",
+      "home": "DET",
+      "away": "DEN",
+      "home_pts": 112,
+      "away_pts": 99,
+      "home_spread": -4.2,
+      "pick": "DET",
+      "p": 0.663,
+      "winner": "DET",
+      "correct": true
+    },
+    {
+      "game_id": "0022600312",
+      "date": "2026-11-30",
+      "season": "2026-27",
+      "home": "CHA",
+      "away": "WAS",
+      "home_pts": 115,
+      "away_pts": 103,
+      "home_spread": -5.0,
+      "pick": "CHA",
+      "p": 0.6905,
+      "winner": "CHA",
+      "correct": true
+    },
     {
       "game_id": "0022600311",
       "date": "2026-11-29",
