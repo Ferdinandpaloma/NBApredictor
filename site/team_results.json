@@ -1,19 +1,19 @@
 {
-  "built_at": "2026-12-03T23:01:09Z",
+  "built_at": "2026-12-04T17:06:41Z",
   "season": "2026-27",
   "record": {
-    "n": 322,
-    "correct": 212,
-    "hit": 0.6584,
-    "avg_p": 0.6824,
+    "n": 325,
+    "correct": 215,
+    "hit": 0.6615,
+    "avg_p": 0.6828,
     "by_conf": [
       {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 83,
-        "correct": 49,
-        "hit": 0.5904,
-        "avg_p": 0.5516
+        "n": 84,
+        "correct": 50,
+        "hit": 0.5952,
+        "avg_p": 0.5514
       },
       {
         "lo": 0.6,
@@ -34,14 +34,56 @@
       {
         "lo": 0.8,
         "hi": 1.0,
-        "n": 47,
-        "correct": 41,
-        "hit": 0.8723,
-        "avg_p": 0.8502
+        "n": 49,
+        "correct": 43,
+        "hit": 0.8776,
+        "avg_p": 0.8491
       }
     ]
   },
   "games": [
+    {
+      "game_id": "0022600340",
+      "date": "2026-12-03",
+      "season": "2026-27",
+      "home": "POR",
+      "away": "UTA",
+      "home_pts": 118,
+      "away_pts": 109,
+      "home_spread": -9.4,
+      "pick": "POR",
+      "p": 0.8194,
+      "winner": "POR",
+      "correct": true
+    },
+    {
+      "game_id": "0022600338",
+      "date": "2026-12-03",
+      "season": "2026-27",
+      "home": "CHI",
+      "away": "CLE",
+      "home_pts": 104,
+      "away_pts": 116,
+      "home_spread": 0.9,
+      "pick": "CLE",
+      "p": 0.5376,
+      "winner": "CLE",
+      "correct": true
+    },
+    {
+      "game_id": "0022600337",
+      "date": "2026-12-03",
+      "season": "2026-27",
+      "home": "MIA",
+      "away": "WAS",
+      "home_pts": 125,
+      "away_pts": 121,
+      "home_spread": -9.8,
+      "pick": "MIA",
+      "p": 0.8284,
+      "winner": "MIA",
+      "correct": true
+    },
     {
       "game_id": "0022600339",
       "date": "2026-12-02",
