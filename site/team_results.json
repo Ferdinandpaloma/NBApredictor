@@ -1,47 +1,173 @@
 {
-  "built_at": "2026-12-05T23:00:06Z",
+  "built_at": "2026-12-07T08:57:45Z",
   "season": "2026-27",
   "record": {
-    "n": 327,
-    "correct": 217,
-    "hit": 0.6636,
-    "avg_p": 0.6826,
+    "n": 336,
+    "correct": 221,
+    "hit": 0.6577,
+    "avg_p": 0.6823,
     "by_conf": [
       {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 85,
-        "correct": 51,
-        "hit": 0.6,
-        "avg_p": 0.5515
+        "n": 89,
+        "correct": 52,
+        "hit": 0.5843,
+        "avg_p": 0.551
       },
       {
         "lo": 0.6,
         "hi": 0.7,
-        "n": 102,
+        "n": 103,
         "correct": 62,
-        "hit": 0.6078,
-        "avg_p": 0.6516
+        "hit": 0.6019,
+        "avg_p": 0.6519
       },
       {
         "lo": 0.7,
         "hi": 0.8,
-        "n": 91,
-        "correct": 61,
-        "hit": 0.6703,
-        "avg_p": 0.7501
+        "n": 93,
+        "correct": 63,
+        "hit": 0.6774,
+        "avg_p": 0.7503
       },
       {
         "lo": 0.8,
         "hi": 1.0,
-        "n": 49,
-        "correct": 43,
-        "hit": 0.8776,
-        "avg_p": 0.8491
+        "n": 51,
+        "correct": 44,
+        "hit": 0.8627,
+        "avg_p": 0.8489
       }
     ]
   },
   "games": [
+    {
+      "game_id": "0022601211",
+      "date": "2026-12-06",
+      "season": "2026-27",
+      "home": "DEN",
+      "away": "SAC",
+      "home_pts": 115,
+      "away_pts": 102,
+      "home_spread": -9.6,
+      "pick": "DEN",
+      "p": 0.8246,
+      "winner": "DEN",
+      "correct": true
+    },
+    {
+      "game_id": "0022601210",
+      "date": "2026-12-06",
+      "season": "2026-27",
+      "home": "OKC",
+      "away": "LAL",
+      "home_pts": 113,
+      "away_pts": 117,
+      "home_spread": -0.3,
+      "pick": "OKC",
+      "p": 0.5129,
+      "winner": "LAL",
+      "correct": false
+    },
+    {
+      "game_id": "0022601209",
+      "date": "2026-12-06",
+      "season": "2026-27",
+      "home": "MIN",
+      "away": "LAC",
+      "home_pts": 105,
+      "away_pts": 104,
+      "home_spread": -8.1,
+      "pick": "MIN",
+      "p": 0.7877,
+      "winner": "MIN",
+      "correct": true
+    },
+    {
+      "game_id": "0022601208",
+      "date": "2026-12-06",
+      "season": "2026-27",
+      "home": "NYK",
+      "away": "WAS",
+      "home_pts": 112,
+      "away_pts": 115,
+      "home_spread": -11.4,
+      "pick": "NYK",
+      "p": 0.8628,
+      "winner": "WAS",
+      "correct": false
+    },
+    {
+      "game_id": "0022601207",
+      "date": "2026-12-06",
+      "season": "2026-27",
+      "home": "CLE",
+      "away": "ORL",
+      "home_pts": 105,
+      "away_pts": 118,
+      "home_spread": -1.1,
+      "pick": "CLE",
+      "p": 0.5435,
+      "winner": "ORL",
+      "correct": false
+    },
+    {
+      "game_id": "0022601206",
+      "date": "2026-12-06",
+      "season": "2026-27",
+      "home": "UTA",
+      "away": "MIL",
+      "home_pts": 136,
+      "away_pts": 109,
+      "home_spread": -1.2,
+      "pick": "UTA",
+      "p": 0.5462,
+      "winner": "UTA",
+      "correct": true
+    },
+    {
+      "game_id": "0022601205",
+      "date": "2026-12-06",
+      "season": "2026-27",
+      "home": "HOU",
+      "away": "PHX",
+      "home_pts": 121,
+      "away_pts": 110,
+      "home_spread": -6.2,
+      "pick": "HOU",
+      "p": 0.7321,
+      "winner": "HOU",
+      "correct": true
+    },
+    {
+      "game_id": "0022601204",
+      "date": "2026-12-05",
+      "season": "2026-27",
+      "home": "POR",
+      "away": "MEM",
+      "home_pts": 88,
+      "away_pts": 102,
+      "home_spread": -4.7,
+      "pick": "POR",
+      "p": 0.6793,
+      "winner": "MEM",
+      "correct": false
+    },
+    {
+      "game_id": "0022601201",
+      "date": "2026-12-05",
+      "season": "2026-27",
+      "home": "DET",
+      "away": "BOS",
+      "home_pts": 103,
+      "away_pts": 117,
+      "home_spread": -1.3,
+      "pick": "DET",
+      "p": 0.5517,
+      "winner": "BOS",
+      "correct": false
+    },
     {
       "game_id": "0022601203",
       "date": "2026-12-04",
