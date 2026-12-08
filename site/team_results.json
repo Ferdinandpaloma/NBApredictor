@@ -1,27 +1,27 @@
 {
-  "built_at": "2026-12-07T23:00:06Z",
+  "built_at": "2026-12-08T17:35:57Z",
   "season": "2026-27",
   "record": {
-    "n": 336,
-    "correct": 221,
-    "hit": 0.6577,
-    "avg_p": 0.6823,
+    "n": 340,
+    "correct": 223,
+    "hit": 0.6559,
+    "avg_p": 0.6817,
     "by_conf": [
       {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 89,
-        "correct": 52,
-        "hit": 0.5843,
-        "avg_p": 0.551
+        "n": 90,
+        "correct": 53,
+        "hit": 0.5889,
+        "avg_p": 0.5513
       },
       {
         "lo": 0.6,
         "hi": 0.7,
-        "n": 103,
-        "correct": 62,
-        "hit": 0.6019,
-        "avg_p": 0.6519
+        "n": 106,
+        "correct": 63,
+        "hit": 0.5943,
+        "avg_p": 0.6518
       },
       {
         "lo": 0.7,
@@ -42,6 +42,62 @@
     ]
   },
   "games": [
+    {
+      "game_id": "0022601215",
+      "date": "2026-12-07",
+      "season": "2026-27",
+      "home": "NOP",
+      "away": "GSW",
+      "home_pts": 119,
+      "away_pts": 120,
+      "home_spread": 2.0,
+      "pick": "GSW",
+      "p": 0.5793,
+      "winner": "GSW",
+      "correct": true
+    },
+    {
+      "game_id": "0022601214",
+      "date": "2026-12-07",
+      "season": "2026-27",
+      "home": "CHI",
+      "away": "BKN",
+      "home_pts": 91,
+      "away_pts": 118,
+      "home_spread": -4.2,
+      "pick": "CHI",
+      "p": 0.6622,
+      "winner": "BKN",
+      "correct": false
+    },
+    {
+      "game_id": "0022601213",
+      "date": "2026-12-07",
+      "season": "2026-27",
+      "home": "TOR",
+      "away": "CHA",
+      "home_pts": 117,
+      "away_pts": 111,
+      "home_spread": -3.4,
+      "pick": "TOR",
+      "p": 0.6327,
+      "winner": "TOR",
+      "correct": true
+    },
+    {
+      "game_id": "0022601212",
+      "date": "2026-12-07",
+      "season": "2026-27",
+      "home": "IND",
+      "away": "MIA",
+      "home_pts": 138,
+      "away_pts": 110,
+      "home_spread": 4.0,
+      "pick": "MIA",
+      "p": 0.6544,
+      "winner": "IND",
+      "correct": false
+    },
     {
       "game_id": "0022601211",
       "date": "2026-12-06",
