@@ -1,27 +1,27 @@
 {
-  "built_at": "2026-12-08T23:06:10Z",
+  "built_at": "2026-12-10T17:00:48Z",
   "season": "2026-27",
   "record": {
-    "n": 340,
-    "correct": 223,
-    "hit": 0.6559,
-    "avg_p": 0.6817,
+    "n": 342,
+    "correct": 225,
+    "hit": 0.6579,
+    "avg_p": 0.6813,
     "by_conf": [
       {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 90,
-        "correct": 53,
-        "hit": 0.5889,
-        "avg_p": 0.5513
+        "n": 91,
+        "correct": 54,
+        "hit": 0.5934,
+        "avg_p": 0.5512
       },
       {
         "lo": 0.6,
         "hi": 0.7,
-        "n": 106,
-        "correct": 63,
-        "hit": 0.5943,
-        "avg_p": 0.6518
+        "n": 107,
+        "correct": 64,
+        "hit": 0.5981,
+        "avg_p": 0.652
       },
       {
         "lo": 0.7,
@@ -42,6 +42,34 @@
     ]
   },
   "games": [
+    {
+      "game_id": "0022601230",
+      "date": "2026-12-08",
+      "season": "2026-27",
+      "home": "MEM",
+      "away": "SAS",
+      "home_pts": 91,
+      "away_pts": 109,
+      "home_spread": 4.6,
+      "pick": "SAS",
+      "p": 0.6764,
+      "winner": "SAS",
+      "correct": true
+    },
+    {
+      "game_id": "0022601229",
+      "date": "2026-12-08",
+      "season": "2026-27",
+      "home": "ATL",
+      "away": "BOS",
+      "home_pts": 97,
+      "away_pts": 111,
+      "home_spread": 1.1,
+      "pick": "BOS",
+      "p": 0.544,
+      "winner": "BOS",
+      "correct": true
+    },
     {
       "game_id": "0022601215",
       "date": "2026-12-07",

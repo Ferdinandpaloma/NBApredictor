@@ -51869,3 +51869,9 @@ match_id,date,tour,event_id,event,round,best_of,status,winner_id,winner,winner_c
 187527,2026-11-21,atp,339-2026,Nitto ATP Finals,Semifinal,5,final,2375,Alexander Zverev,Germany,2383,Daniil Medvedev,Russia,7 6,6 4,7 ,0 
 187528,2026-11-21,atp,339-2026,Nitto ATP Finals,Semifinal,5,final,3782,Carlos Alcaraz,Spain,9250,Ben Shelton,USA,3 6 7,6 3 6,  7,  1
 187529,2026-11-22,atp,339-2026,Nitto ATP Finals,Final,5,final,3782,Carlos Alcaraz,Spain,2375,Alexander Zverev,Germany,6 7,2 6, 9, 7
+187752,2026-12-09,atp,865-2026,Next Gen ATP Finals,Group Stage,5,final,11640,Martin Landaluce,Spain,11457,Joel Josef Schwaerzler,Austria,4 4 4,1 2 2,  ,  
+187753,2026-12-09,atp,865-2026,Next Gen ATP Finals,Group Stage,5,final,11641,Darwin Blanch,USA,14601,Federico Cina,Italy,2 4 4 4,4 2 2 3,   7,   5
+187758,2026-12-09,atp,865-2026,Next Gen ATP Finals,Group Stage,5,final,15473,Moise Kouame,France,15203,Pierluigi Basile,Italy,2 2 4 4 4,4 4 1 3 3,   11 9,   9 7
+187759,2026-12-09,atp,865-2026,Next Gen ATP Finals,Group Stage,5,final,10640,Jan Kumstat,Czechia,13871,Rei Sakamoto,Japan,4 4 4,1 1 1,  ,  
+187757,2026-12-10,atp,865-2026,Next Gen ATP Finals,Group Stage,5,final,10640,Jan Kumstat,Czechia,15473,Moise Kouame,France,4 4 4,0 1 2,  ,  
+187760,2026-12-10,atp,865-2026,Next Gen ATP Finals,Group Stage,5,final,13871,Rei Sakamoto,Japan,15203,Pierluigi Basile,Italy,4 4 4,3 2 1,7  ,2  
