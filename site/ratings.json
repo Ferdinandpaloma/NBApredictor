@@ -1,27 +1,27 @@
 [
   {
     "team": "SAS",
-    "elo": 1723.4
+    "elo": 1712.4
   },
   {
     "team": "BOS",
-    "elo": 1680.8
+    "elo": 1696.8
   },
   {
     "team": "HOU",
-    "elo": 1655.4
-  },
-  {
-    "team": "DET",
-    "elo": 1643.6
+    "elo": 1640.7
   },
   {
     "team": "MIN",
-    "elo": 1622.8
+    "elo": 1632.4
+  },
+  {
+    "team": "DET",
+    "elo": 1625.0
   },
   {
     "team": "NYK",
-    "elo": 1620.2
+    "elo": 1613.8
   },
   {
     "team": "LAL",
@@ -29,39 +29,43 @@
   },
   {
     "team": "OKC",
-    "elo": 1588.3
+    "elo": 1591.8
   },
   {
     "team": "ATL",
-    "elo": 1573.3
+    "elo": 1584.3
   },
   {
     "team": "MIA",
-    "elo": 1569.3
-  },
-  {
-    "team": "PHI",
-    "elo": 1556.5
-  },
-  {
-    "team": "POR",
-    "elo": 1552.2
+    "elo": 1575.7
   },
   {
     "team": "ORL",
-    "elo": 1535.6
+    "elo": 1558.1
+  },
+  {
+    "team": "POR",
+    "elo": 1541.2
+  },
+  {
+    "team": "PHI",
+    "elo": 1534.0
   },
   {
     "team": "DEN",
-    "elo": 1521.3
+    "elo": 1532.0
   },
   {
     "team": "MEM",
-    "elo": 1513.6
+    "elo": 1520.1
   },
   {
     "team": "TOR",
-    "elo": 1507.9
+    "elo": 1504.4
+  },
+  {
+    "team": "GSW",
+    "elo": 1500.0
   },
   {
     "team": "DAL",
@@ -69,54 +73,50 @@
   },
   {
     "team": "CLE",
-    "elo": 1488.2
-  },
-  {
-    "team": "GSW",
-    "elo": 1485.4
+    "elo": 1473.6
   },
   {
     "team": "PHX",
-    "elo": 1474.7
+    "elo": 1465.1
   },
   {
     "team": "IND",
-    "elo": 1431.4
+    "elo": 1450.0
   },
   {
     "team": "CHA",
-    "elo": 1423.5
-  },
-  {
-    "team": "LAC",
-    "elo": 1416.4
+    "elo": 1431.6
   },
   {
     "team": "CHI",
-    "elo": 1400.8
+    "elo": 1415.5
+  },
+  {
+    "team": "LAC",
+    "elo": 1415.4
   },
   {
     "team": "BKN",
-    "elo": 1376.5
+    "elo": 1372.5
   },
   {
     "team": "UTA",
-    "elo": 1374.1
+    "elo": 1363.4
   },
   {
     "team": "NOP",
-    "elo": 1348.5
+    "elo": 1362.0
   },
   {
     "team": "MIL",
-    "elo": 1336.7
+    "elo": 1330.2
   },
   {
     "team": "WAS",
-    "elo": 1336.5
+    "elo": 1328.4
   },
   {
     "team": "SAC",
-    "elo": 1291.4
+    "elo": 1277.9
   }
 ]
