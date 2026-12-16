@@ -1,19 +1,19 @@
 {
-  "built_at": "2026-12-15T23:11:09Z",
+  "built_at": "2026-12-16T17:15:23Z",
   "season": "2026-27",
   "record": {
-    "n": 381,
-    "correct": 247,
-    "hit": 0.6483,
-    "avg_p": 0.6787,
+    "n": 383,
+    "correct": 248,
+    "hit": 0.6475,
+    "avg_p": 0.6786,
     "by_conf": [
       {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 108,
+        "n": 109,
         "correct": 61,
-        "hit": 0.5648,
-        "avg_p": 0.5522
+        "hit": 0.5596,
+        "avg_p": 0.5523
       },
       {
         "lo": 0.6,
@@ -26,10 +26,10 @@
       {
         "lo": 0.7,
         "hi": 0.8,
-        "n": 100,
-        "correct": 67,
-        "hit": 0.67,
-        "avg_p": 0.7495
+        "n": 101,
+        "correct": 68,
+        "hit": 0.6733,
+        "avg_p": 0.7493
       },
       {
         "lo": 0.8,
@@ -42,6 +42,34 @@
     ]
   },
   "games": [
+    {
+      "game_id": "0022600367",
+      "date": "2026-12-15",
+      "season": "2026-27",
+      "home": "POR",
+      "away": "DEN",
+      "home_pts": 111,
+      "away_pts": 120,
+      "home_spread": -1.8,
+      "pick": "POR",
+      "p": 0.5704,
+      "winner": "DEN",
+      "correct": false
+    },
+    {
+      "game_id": "0022600366",
+      "date": "2026-12-15",
+      "season": "2026-27",
+      "home": "CLE",
+      "away": "SAS",
+      "home_pts": 113,
+      "away_pts": 117,
+      "home_spread": 6.2,
+      "pick": "SAS",
+      "p": 0.7305,
+      "winner": "SAS",
+      "correct": true
+    },
     {
       "game_id": "0022600365",
       "date": "2026-12-14",
