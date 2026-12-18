@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-17T23:07:38Z",
+  "built_at": "2026-12-18T17:00:15Z",
   "season": "2026-27",
   "backtest": {
-    "games": 9302,
+    "games": 9305,
     "accuracy": 0.6484,
-    "brier": 0.2191,
+    "brier": 0.2192,
     "log_loss": 0.628,
-    "raw_accuracy": 0.6412,
+    "raw_accuracy": 0.6411,
     "raw_brier": 0.2237,
     "raw_log_loss": 0.6393
   },
