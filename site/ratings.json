@@ -1,7 +1,7 @@
 [
   {
     "team": "SAS",
-    "elo": 1710.0
+    "elo": 1711.0
   },
   {
     "team": "BOS",
@@ -9,7 +9,7 @@
   },
   {
     "team": "LAL",
-    "elo": 1650.5
+    "elo": 1651.6
   },
   {
     "team": "HOU",
@@ -17,11 +17,11 @@
   },
   {
     "team": "NYK",
-    "elo": 1617.3
+    "elo": 1608.2
   },
   {
     "team": "MIN",
-    "elo": 1608.3
+    "elo": 1594.8
   },
   {
     "team": "OKC",
@@ -33,47 +33,47 @@
   },
   {
     "team": "MIA",
-    "elo": 1579.1
+    "elo": 1581.6
   },
   {
     "team": "ATL",
     "elo": 1569.6
   },
   {
-    "team": "POR",
-    "elo": 1549.8
+    "team": "DEN",
+    "elo": 1548.9
   },
   {
     "team": "ORL",
-    "elo": 1543.7
-  },
-  {
-    "team": "DEN",
-    "elo": 1526.1
-  },
-  {
-    "team": "PHI",
-    "elo": 1523.7
+    "elo": 1548.0
   },
   {
     "team": "PHX",
-    "elo": 1523.3
+    "elo": 1536.8
+  },
+  {
+    "team": "POR",
+    "elo": 1531.0
+  },
+  {
+    "team": "PHI",
+    "elo": 1513.9
+  },
+  {
+    "team": "MEM",
+    "elo": 1507.1
   },
   {
     "team": "DAL",
     "elo": 1505.6
   },
   {
-    "team": "MEM",
-    "elo": 1497.9
+    "team": "CLE",
+    "elo": 1504.7
   },
   {
     "team": "TOR",
     "elo": 1496.6
-  },
-  {
-    "team": "CLE",
-    "elo": 1495.6
   },
   {
     "team": "GSW",
@@ -81,42 +81,42 @@
   },
   {
     "team": "IND",
-    "elo": 1464.9
+    "elo": 1463.9
   },
   {
     "team": "CHA",
-    "elo": 1453.5
+    "elo": 1463.4
   },
   {
     "team": "CHI",
-    "elo": 1431.1
-  },
-  {
-    "team": "LAC",
-    "elo": 1390.8
+    "elo": 1428.6
   },
   {
     "team": "BKN",
-    "elo": 1375.2
+    "elo": 1394.1
+  },
+  {
+    "team": "LAC",
+    "elo": 1368.1
   },
   {
     "team": "UTA",
     "elo": 1343.9
   },
   {
-    "team": "NOP",
-    "elo": 1335.7
-  },
-  {
     "team": "WAS",
     "elo": 1332.7
   },
   {
+    "team": "NOP",
+    "elo": 1326.6
+  },
+  {
     "team": "MIL",
-    "elo": 1308.2
+    "elo": 1307.2
   },
   {
     "team": "SAC",
-    "elo": 1293.8
+    "elo": 1289.5
   }
 ]
