@@ -1,26 +1,26 @@
 {
-  "built_at": "2026-12-22T23:05:58Z",
+  "built_at": "2026-12-23T23:08:00Z",
   "season": "2026-27",
   "record": {
-    "n": 435,
+    "n": 438,
     "correct": 283,
-    "hit": 0.6506,
-    "avg_p": 0.6772,
+    "hit": 0.6461,
+    "avg_p": 0.6765,
     "by_conf": [
       {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 128,
+        "n": 130,
         "correct": 72,
-        "hit": 0.5625,
-        "avg_p": 0.553
+        "hit": 0.5538,
+        "avg_p": 0.5529
       },
       {
         "lo": 0.6,
         "hi": 0.7,
-        "n": 131,
+        "n": 132,
         "correct": 81,
-        "hit": 0.6183,
+        "hit": 0.6136,
         "avg_p": 0.6506
       },
       {
@@ -42,6 +42,48 @@
     ]
   },
   "games": [
+    {
+      "game_id": "0022600422",
+      "date": "2026-12-22",
+      "season": "2026-27",
+      "home": "GSW",
+      "away": "DAL",
+      "home_pts": 118,
+      "away_pts": 128,
+      "home_spread": -0.9,
+      "pick": "GSW",
+      "p": 0.5359,
+      "winner": "DAL",
+      "correct": false
+    },
+    {
+      "game_id": "0022600421",
+      "date": "2026-12-22",
+      "season": "2026-27",
+      "home": "OKC",
+      "away": "DET",
+      "home_pts": 117,
+      "away_pts": 127,
+      "home_spread": -1.5,
+      "pick": "OKC",
+      "p": 0.5612,
+      "winner": "DET",
+      "correct": false
+    },
+    {
+      "game_id": "0022600420",
+      "date": "2026-12-22",
+      "season": "2026-27",
+      "home": "WAS",
+      "away": "TOR",
+      "home_pts": 109,
+      "away_pts": 102,
+      "home_spread": 3.8,
+      "pick": "TOR",
+      "p": 0.648,
+      "winner": "WAS",
+      "correct": false
+    },
     {
       "game_id": "0022600419",
       "date": "2026-12-21",
