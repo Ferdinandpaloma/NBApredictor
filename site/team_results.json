@@ -1,19 +1,19 @@
 {
-  "built_at": "2026-12-25T23:00:01Z",
+  "built_at": "2026-12-26T17:00:09Z",
   "season": "2026-27",
   "record": {
-    "n": 455,
-    "correct": 294,
-    "hit": 0.6462,
-    "avg_p": 0.6769,
+    "n": 458,
+    "correct": 295,
+    "hit": 0.6441,
+    "avg_p": 0.6765,
     "by_conf": [
       {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 133,
-        "correct": 74,
-        "hit": 0.5564,
-        "avg_p": 0.553
+        "n": 135,
+        "correct": 75,
+        "hit": 0.5556,
+        "avg_p": 0.5535
       },
       {
         "lo": 0.6,
@@ -26,10 +26,10 @@
       {
         "lo": 0.7,
         "hi": 0.8,
-        "n": 115,
+        "n": 116,
         "correct": 79,
-        "hit": 0.687,
-        "avg_p": 0.7489
+        "hit": 0.681,
+        "avg_p": 0.7485
       },
       {
         "lo": 0.8,
@@ -42,6 +42,48 @@
     ]
   },
   "games": [
+    {
+      "game_id": "0022600014",
+      "date": "2026-12-25",
+      "season": "2026-27",
+      "home": "GSW",
+      "away": "DEN",
+      "home_pts": 108,
+      "away_pts": 116,
+      "home_spread": 2.2,
+      "pick": "DEN",
+      "p": 0.5871,
+      "winner": "DEN",
+      "correct": true
+    },
+    {
+      "game_id": "0022600013",
+      "date": "2026-12-25",
+      "season": "2026-27",
+      "home": "MIN",
+      "away": "OKC",
+      "home_pts": 107,
+      "away_pts": 114,
+      "home_spread": -1.9,
+      "pick": "MIN",
+      "p": 0.5758,
+      "winner": "OKC",
+      "correct": false
+    },
+    {
+      "game_id": "0022600012",
+      "date": "2026-12-25",
+      "season": "2026-27",
+      "home": "LAL",
+      "away": "PHI",
+      "home_pts": 104,
+      "away_pts": 126,
+      "home_spread": -5.4,
+      "pick": "LAL",
+      "p": 0.7059,
+      "winner": "PHI",
+      "correct": false
+    },
     {
       "game_id": "0022600011",
       "date": "2026-12-25",
