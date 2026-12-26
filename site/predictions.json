@@ -1,38 +1,5 @@
 [
   {
-    "game_id": "0022600438",
-    "date": "2026-12-26",
-    "home": "WAS",
-    "away": "POR",
-    "home_elo": 1333.6,
-    "away_elo": 1529.4,
-    "home_win_prob": 0.3154,
-    "away_win_prob": 0.6846,
-    "home_spread": 4.8
-  },
-  {
-    "game_id": "0022600439",
-    "date": "2026-12-26",
-    "home": "ATL",
-    "away": "CHA",
-    "home_elo": 1585.4,
-    "away_elo": 1486.9,
-    "home_win_prob": 0.6781,
-    "away_win_prob": 0.3219,
-    "home_spread": -4.6
-  },
-  {
-    "game_id": "0022600440",
-    "date": "2026-12-26",
-    "home": "UTA",
-    "away": "IND",
-    "home_elo": 1374.7,
-    "away_elo": 1500.0,
-    "home_win_prob": 0.3987,
-    "away_win_prob": 0.6013,
-    "home_spread": 2.6
-  },
-  {
     "game_id": "0022600441",
     "date": "2026-12-26",
     "home": "BKN",
@@ -104,10 +71,10 @@
     "home": "CLE",
     "away": "WAS",
     "home_elo": 1514.4,
-    "away_elo": 1333.6,
-    "home_win_prob": 0.7631,
-    "away_win_prob": 0.2369,
-    "home_spread": -7.3
+    "away_elo": 1347.8,
+    "home_win_prob": 0.7495,
+    "away_win_prob": 0.2505,
+    "home_spread": -6.8
   },
   {
     "game_id": "0022600448",
@@ -159,10 +126,10 @@
     "home": "DET",
     "away": "POR",
     "home_elo": 1591.1,
-    "away_elo": 1529.4,
-    "home_win_prob": 0.6353,
-    "away_win_prob": 0.3647,
-    "home_spread": -3.4
+    "away_elo": 1515.1,
+    "home_win_prob": 0.6522,
+    "away_win_prob": 0.3478,
+    "home_spread": -3.9
   },
   {
     "game_id": "0022600453",
@@ -334,11 +301,11 @@
     "date": "2026-12-29",
     "home": "POR",
     "away": "BKN",
-    "home_elo": 1529.4,
+    "home_elo": 1515.1,
     "away_elo": 1391.7,
-    "home_win_prob": 0.7205,
-    "away_win_prob": 0.2795,
-    "home_spread": -5.9
+    "home_win_prob": 0.7054,
+    "away_win_prob": 0.2946,
+    "home_spread": -5.4
   },
   {
     "game_id": "0022600469",
@@ -379,10 +346,10 @@
     "home": "TOR",
     "away": "WAS",
     "home_elo": 1470.6,
-    "away_elo": 1333.6,
-    "home_win_prob": 0.7199,
-    "away_win_prob": 0.2801,
-    "home_spread": -5.9
+    "away_elo": 1347.8,
+    "home_win_prob": 0.7048,
+    "away_win_prob": 0.2952,
+    "home_spread": -5.4
   },
   {
     "game_id": "0022600473",
@@ -532,11 +499,11 @@
     "date": "2027-01-01",
     "home": "WAS",
     "away": "SAS",
-    "home_elo": 1333.6,
+    "home_elo": 1347.8,
     "away_elo": 1717.6,
-    "home_win_prob": 0.1484,
-    "away_win_prob": 0.8516,
-    "home_spread": 10.8
+    "home_win_prob": 0.1579,
+    "away_win_prob": 0.8421,
+    "home_spread": 10.4
   },
   {
     "game_id": "0022600487",
