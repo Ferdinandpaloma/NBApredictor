@@ -1,71 +1,5 @@
 [
   {
-    "game_id": "0022600441",
-    "date": "2026-12-26",
-    "home": "BKN",
-    "away": "NOP",
-    "home_elo": 1391.7,
-    "away_elo": 1321.2,
-    "home_win_prob": 0.6457,
-    "away_win_prob": 0.3543,
-    "home_spread": -3.7
-  },
-  {
-    "game_id": "0022600442",
-    "date": "2026-12-26",
-    "home": "ORL",
-    "away": "TOR",
-    "home_elo": 1524.5,
-    "away_elo": 1470.6,
-    "home_win_prob": 0.6258,
-    "away_win_prob": 0.3742,
-    "home_spread": -3.2
-  },
-  {
-    "game_id": "0022600443",
-    "date": "2026-12-26",
-    "home": "CHI",
-    "away": "DET",
-    "home_elo": 1476.3,
-    "away_elo": 1591.1,
-    "home_win_prob": 0.4117,
-    "away_win_prob": 0.5883,
-    "home_spread": 2.2
-  },
-  {
-    "game_id": "0022600444",
-    "date": "2026-12-26",
-    "home": "DAL",
-    "away": "PHX",
-    "home_elo": 1523.8,
-    "away_elo": 1500.6,
-    "home_win_prob": 0.5881,
-    "away_win_prob": 0.4119,
-    "home_spread": -2.2
-  },
-  {
-    "game_id": "0022600445",
-    "date": "2026-12-26",
-    "home": "LAC",
-    "away": "MEM",
-    "home_elo": 1375.3,
-    "away_elo": 1522.5,
-    "home_win_prob": 0.3718,
-    "away_win_prob": 0.6282,
-    "home_spread": 3.3
-  },
-  {
-    "game_id": "0022600446",
-    "date": "2026-12-27",
-    "home": "HOU",
-    "away": "OKC",
-    "home_elo": 1663.0,
-    "away_elo": 1597.5,
-    "home_win_prob": 0.6398,
-    "away_win_prob": 0.3602,
-    "home_spread": -3.6
-  },
-  {
     "game_id": "0022600447",
     "date": "2026-12-27",
     "home": "CLE",
@@ -82,10 +16,10 @@
     "home": "MIA",
     "away": "CHA",
     "home_elo": 1525.4,
-    "away_elo": 1486.9,
-    "home_win_prob": 0.6071,
-    "away_win_prob": 0.3929,
-    "home_spread": -2.7
+    "away_elo": 1498.3,
+    "home_win_prob": 0.5929,
+    "away_win_prob": 0.4071,
+    "home_spread": -2.3
   },
   {
     "game_id": "0022600449",
@@ -93,21 +27,21 @@
     "home": "NYK",
     "away": "BKN",
     "home_elo": 1573.2,
-    "away_elo": 1391.7,
-    "home_win_prob": 0.7637,
-    "away_win_prob": 0.2363,
-    "home_spread": -7.3
+    "away_elo": 1394.4,
+    "home_win_prob": 0.7612,
+    "away_win_prob": 0.2388,
+    "home_spread": -7.2
   },
   {
     "game_id": "0022600450",
     "date": "2026-12-27",
     "home": "ORL",
     "away": "MIL",
-    "home_elo": 1524.5,
+    "home_elo": 1529.9,
     "away_elo": 1303.2,
-    "home_win_prob": 0.7988,
-    "away_win_prob": 0.2012,
-    "home_spread": -8.6
+    "home_win_prob": 0.8033,
+    "away_win_prob": 0.1967,
+    "home_spread": -8.7
   },
   {
     "game_id": "0022600451",
@@ -115,21 +49,21 @@
     "home": "SAC",
     "away": "UTA",
     "home_elo": 1285.0,
-    "away_elo": 1374.7,
-    "home_win_prob": 0.4434,
-    "away_win_prob": 0.5566,
-    "home_spread": 1.4
+    "away_elo": 1369.0,
+    "home_win_prob": 0.4507,
+    "away_win_prob": 0.5493,
+    "home_spread": 1.2
   },
   {
     "game_id": "0022600452",
     "date": "2026-12-27",
     "home": "DET",
     "away": "POR",
-    "home_elo": 1591.1,
+    "home_elo": 1600.3,
     "away_elo": 1515.1,
-    "home_win_prob": 0.6522,
-    "away_win_prob": 0.3478,
-    "home_spread": -3.9
+    "home_win_prob": 0.6629,
+    "away_win_prob": 0.3371,
+    "home_spread": -4.2
   },
   {
     "game_id": "0022600453",
@@ -137,10 +71,10 @@
     "home": "SAS",
     "away": "ATL",
     "home_elo": 1717.6,
-    "away_elo": 1585.4,
-    "home_win_prob": 0.7148,
-    "away_win_prob": 0.2852,
-    "home_spread": -5.7
+    "away_elo": 1574.0,
+    "home_win_prob": 0.7266,
+    "away_win_prob": 0.2734,
+    "home_spread": -6.1
   },
   {
     "game_id": "0022600454",
@@ -148,10 +82,10 @@
     "home": "DEN",
     "away": "IND",
     "home_elo": 1589.4,
-    "away_elo": 1500.0,
-    "home_win_prob": 0.6676,
-    "away_win_prob": 0.3324,
-    "home_spread": -4.3
+    "away_elo": 1505.8,
+    "home_win_prob": 0.661,
+    "away_win_prob": 0.339,
+    "home_spread": -4.1
   },
   {
     "game_id": "0022600455",
@@ -169,11 +103,11 @@
     "date": "2026-12-27",
     "home": "LAC",
     "away": "PHI",
-    "home_elo": 1375.3,
+    "home_elo": 1360.7,
     "away_elo": 1529.3,
-    "home_win_prob": 0.3637,
-    "away_win_prob": 0.6363,
-    "home_spread": 3.5
+    "home_win_prob": 0.3464,
+    "away_win_prob": 0.6536,
+    "home_spread": 3.9
   },
   {
     "game_id": "0022600457",
@@ -181,21 +115,21 @@
     "home": "LAL",
     "away": "MEM",
     "home_elo": 1586.3,
-    "away_elo": 1522.5,
-    "home_win_prob": 0.6377,
-    "away_win_prob": 0.3623,
-    "home_spread": -3.5
+    "away_elo": 1537.1,
+    "home_win_prob": 0.6201,
+    "away_win_prob": 0.3799,
+    "home_spread": -3.0
   },
   {
     "game_id": "0022600458",
     "date": "2026-12-28",
     "home": "TOR",
     "away": "NOP",
-    "home_elo": 1470.6,
-    "away_elo": 1321.2,
-    "home_win_prob": 0.7326,
-    "away_win_prob": 0.2674,
-    "home_spread": -6.3
+    "home_elo": 1465.3,
+    "away_elo": 1318.5,
+    "home_win_prob": 0.7299,
+    "away_win_prob": 0.2701,
+    "home_spread": -6.2
   },
   {
     "game_id": "0022600459",
@@ -213,11 +147,11 @@
     "date": "2026-12-28",
     "home": "PHX",
     "away": "GSW",
-    "home_elo": 1500.6,
+    "home_elo": 1495.2,
     "away_elo": 1458.3,
-    "home_win_prob": 0.6118,
-    "away_win_prob": 0.3882,
-    "home_spread": -2.8
+    "home_win_prob": 0.6051,
+    "away_win_prob": 0.3949,
+    "home_spread": -2.6
   },
   {
     "game_id": "0022600461",
@@ -235,66 +169,66 @@
     "date": "2026-12-29",
     "home": "ATL",
     "away": "CHI",
-    "home_elo": 1585.4,
-    "away_elo": 1476.3,
-    "home_win_prob": 0.6899,
-    "away_win_prob": 0.3101,
-    "home_spread": -5.0
+    "home_elo": 1574.0,
+    "away_elo": 1467.1,
+    "home_win_prob": 0.6875,
+    "away_win_prob": 0.3125,
+    "home_spread": -4.9
   },
   {
     "game_id": "0022600463",
     "date": "2026-12-29",
     "home": "CHA",
     "away": "ORL",
-    "home_elo": 1486.9,
-    "away_elo": 1524.5,
-    "home_win_prob": 0.5104,
-    "away_win_prob": 0.4896,
-    "home_spread": -0.3
+    "home_elo": 1498.3,
+    "away_elo": 1529.9,
+    "home_win_prob": 0.5181,
+    "away_win_prob": 0.4819,
+    "home_spread": -0.5
   },
   {
     "game_id": "0022600464",
     "date": "2026-12-29",
     "home": "IND",
     "away": "LAC",
-    "home_elo": 1500.0,
-    "away_elo": 1375.3,
-    "home_win_prob": 0.7069,
-    "away_win_prob": 0.2931,
-    "home_spread": -5.5
+    "home_elo": 1505.8,
+    "away_elo": 1360.7,
+    "home_win_prob": 0.7282,
+    "away_win_prob": 0.2718,
+    "home_spread": -6.1
   },
   {
     "game_id": "0022600465",
     "date": "2026-12-29",
     "home": "DAL",
     "away": "MIA",
-    "home_elo": 1523.8,
+    "home_elo": 1529.3,
     "away_elo": 1525.4,
-    "home_win_prob": 0.5568,
-    "away_win_prob": 0.4432,
-    "home_spread": -1.4
+    "home_win_prob": 0.5637,
+    "away_win_prob": 0.4363,
+    "home_spread": -1.6
   },
   {
     "game_id": "0022600466",
     "date": "2026-12-29",
     "home": "MEM",
     "away": "SAS",
-    "home_elo": 1522.5,
+    "home_elo": 1537.1,
     "away_elo": 1717.6,
-    "home_win_prob": 0.3162,
-    "away_win_prob": 0.6838,
-    "home_spread": 4.8
+    "home_win_prob": 0.3327,
+    "away_win_prob": 0.6673,
+    "home_spread": 4.3
   },
   {
     "game_id": "0022600467",
     "date": "2026-12-29",
     "home": "OKC",
     "away": "MIL",
-    "home_elo": 1597.5,
+    "home_elo": 1621.9,
     "away_elo": 1303.2,
-    "home_win_prob": 0.8527,
-    "away_win_prob": 0.1473,
-    "home_spread": -10.9
+    "home_win_prob": 0.8678,
+    "away_win_prob": 0.1322,
+    "home_spread": -11.7
   },
   {
     "game_id": "0022600468",
@@ -302,10 +236,10 @@
     "home": "POR",
     "away": "BKN",
     "home_elo": 1515.1,
-    "away_elo": 1391.7,
-    "home_win_prob": 0.7054,
-    "away_win_prob": 0.2946,
-    "home_spread": -5.4
+    "away_elo": 1394.4,
+    "home_win_prob": 0.7026,
+    "away_win_prob": 0.2974,
+    "home_spread": -5.3
   },
   {
     "game_id": "0022600469",
@@ -324,65 +258,65 @@
     "home": "LAL",
     "away": "HOU",
     "home_elo": 1586.3,
-    "away_elo": 1663.0,
-    "home_win_prob": 0.46,
-    "away_win_prob": 0.54,
-    "home_spread": 1.0
+    "away_elo": 1638.7,
+    "home_win_prob": 0.4914,
+    "away_win_prob": 0.5086,
+    "home_spread": 0.2
   },
   {
     "game_id": "0022600471",
     "date": "2026-12-30",
     "home": "DET",
     "away": "NOP",
-    "home_elo": 1591.1,
-    "away_elo": 1321.2,
-    "home_win_prob": 0.8362,
-    "away_win_prob": 0.1638,
-    "home_spread": -10.1
+    "home_elo": 1600.3,
+    "away_elo": 1318.5,
+    "home_win_prob": 0.8444,
+    "away_win_prob": 0.1556,
+    "home_spread": -10.5
   },
   {
     "game_id": "0022600472",
     "date": "2026-12-30",
     "home": "TOR",
     "away": "WAS",
-    "home_elo": 1470.6,
+    "home_elo": 1465.3,
     "away_elo": 1347.8,
-    "home_win_prob": 0.7048,
-    "away_win_prob": 0.2952,
-    "home_spread": -5.4
+    "home_win_prob": 0.699,
+    "away_win_prob": 0.301,
+    "home_spread": -5.2
   },
   {
     "game_id": "0022600473",
     "date": "2026-12-30",
     "home": "CHI",
     "away": "BOS",
-    "home_elo": 1476.3,
+    "home_elo": 1467.1,
     "away_elo": 1713.3,
-    "home_win_prob": 0.2713,
-    "away_win_prob": 0.7287,
-    "home_spread": 6.1
+    "home_win_prob": 0.262,
+    "away_win_prob": 0.738,
+    "home_spread": 6.4
   },
   {
     "game_id": "0022600474",
     "date": "2026-12-30",
     "home": "PHX",
     "away": "PHI",
-    "home_elo": 1500.6,
+    "home_elo": 1495.2,
     "away_elo": 1529.3,
-    "home_win_prob": 0.522,
-    "away_win_prob": 0.478,
-    "home_spread": -0.5
+    "home_win_prob": 0.5149,
+    "away_win_prob": 0.4851,
+    "home_spread": -0.4
   },
   {
     "game_id": "0022600475",
     "date": "2026-12-30",
     "home": "UTA",
     "away": "NYK",
-    "home_elo": 1374.7,
+    "home_elo": 1369.0,
     "away_elo": 1573.2,
-    "home_win_prob": 0.3124,
-    "away_win_prob": 0.6876,
-    "home_spread": 4.9
+    "home_win_prob": 0.3061,
+    "away_win_prob": 0.6939,
+    "home_spread": 5.1
   },
   {
     "game_id": "0022600476",
@@ -390,32 +324,32 @@
     "home": "GSW",
     "away": "HOU",
     "home_elo": 1458.3,
-    "away_elo": 1663.0,
-    "home_win_prob": 0.3055,
-    "away_win_prob": 0.6945,
-    "home_spread": 5.1
+    "away_elo": 1638.7,
+    "home_win_prob": 0.3328,
+    "away_win_prob": 0.6672,
+    "home_spread": 4.3
   },
   {
     "game_id": "0022600477",
     "date": "2026-12-31",
     "home": "CHA",
     "away": "SAS",
-    "home_elo": 1486.9,
+    "home_elo": 1498.3,
     "away_elo": 1717.6,
-    "home_win_prob": 0.2777,
-    "away_win_prob": 0.7223,
-    "home_spread": 5.9
+    "home_win_prob": 0.2897,
+    "away_win_prob": 0.7103,
+    "home_spread": 5.6
   },
   {
     "game_id": "0022600478",
     "date": "2026-12-31",
     "home": "ATL",
     "away": "MIL",
-    "home_elo": 1585.4,
+    "home_elo": 1574.0,
     "away_elo": 1303.2,
-    "home_win_prob": 0.8447,
-    "away_win_prob": 0.1553,
-    "home_spread": -10.5
+    "home_win_prob": 0.8368,
+    "away_win_prob": 0.1632,
+    "home_spread": -10.1
   },
   {
     "game_id": "0022600479",
@@ -423,20 +357,20 @@
     "home": "CLE",
     "away": "LAC",
     "home_elo": 1514.4,
-    "away_elo": 1375.3,
-    "home_win_prob": 0.722,
-    "away_win_prob": 0.278,
-    "home_spread": -5.9
+    "away_elo": 1360.7,
+    "home_win_prob": 0.7369,
+    "away_win_prob": 0.2631,
+    "home_spread": -6.4
   },
   {
     "game_id": "0022600480",
     "date": "2026-12-31",
     "home": "IND",
     "away": "ORL",
-    "home_elo": 1500.0,
-    "away_elo": 1524.5,
-    "home_win_prob": 0.5274,
-    "away_win_prob": 0.4726,
+    "home_elo": 1505.8,
+    "away_elo": 1529.9,
+    "home_win_prob": 0.5278,
+    "away_win_prob": 0.4722,
     "home_spread": -0.7
   },
   {
@@ -456,9 +390,9 @@
     "home": "SAC",
     "away": "BKN",
     "home_elo": 1285.0,
-    "away_elo": 1391.7,
-    "home_win_prob": 0.4218,
-    "away_win_prob": 0.5782,
+    "away_elo": 1394.4,
+    "home_win_prob": 0.4185,
+    "away_win_prob": 0.5815,
     "home_spread": 2.0
   },
   {
@@ -466,33 +400,33 @@
     "date": "2026-12-31",
     "home": "NOP",
     "away": "LAL",
-    "home_elo": 1321.2,
+    "home_elo": 1318.5,
     "away_elo": 1586.3,
-    "home_win_prob": 0.2436,
-    "away_win_prob": 0.7564,
-    "home_spread": 7.0
+    "home_win_prob": 0.2411,
+    "away_win_prob": 0.7589,
+    "home_spread": 7.1
   },
   {
     "game_id": "0022600484",
     "date": "2026-12-31",
     "home": "OKC",
     "away": "MIA",
-    "home_elo": 1597.5,
+    "home_elo": 1621.9,
     "away_elo": 1525.4,
-    "home_win_prob": 0.6476,
-    "away_win_prob": 0.3524,
-    "home_spread": -3.8
+    "home_win_prob": 0.6758,
+    "away_win_prob": 0.3242,
+    "home_spread": -4.6
   },
   {
     "game_id": "0022600485",
     "date": "2026-12-31",
     "home": "PHX",
     "away": "NYK",
-    "home_elo": 1500.6,
+    "home_elo": 1495.2,
     "away_elo": 1573.2,
-    "home_win_prob": 0.4654,
-    "away_win_prob": 0.5346,
-    "home_spread": 0.9
+    "home_win_prob": 0.4584,
+    "away_win_prob": 0.5416,
+    "home_spread": 1.0
   },
   {
     "game_id": "0022600486",
@@ -510,22 +444,22 @@
     "date": "2027-01-01",
     "home": "DET",
     "away": "ORL",
-    "home_elo": 1591.1,
-    "away_elo": 1524.5,
-    "home_win_prob": 0.6411,
-    "away_win_prob": 0.3589,
-    "home_spread": -3.6
+    "home_elo": 1600.3,
+    "away_elo": 1529.9,
+    "home_win_prob": 0.6456,
+    "away_win_prob": 0.3544,
+    "home_spread": -3.7
   },
   {
     "game_id": "0022600488",
     "date": "2027-01-01",
     "home": "TOR",
     "away": "LAC",
-    "home_elo": 1470.6,
-    "away_elo": 1375.3,
-    "home_win_prob": 0.6745,
-    "away_win_prob": 0.3255,
-    "home_spread": -4.5
+    "home_elo": 1465.3,
+    "away_elo": 1360.7,
+    "home_win_prob": 0.6848,
+    "away_win_prob": 0.3152,
+    "home_spread": -4.8
   },
   {
     "game_id": "0022600489",
@@ -543,21 +477,131 @@
     "date": "2027-01-01",
     "home": "HOU",
     "away": "DAL",
-    "home_elo": 1663.0,
-    "away_elo": 1523.8,
-    "home_win_prob": 0.7221,
-    "away_win_prob": 0.2779,
-    "home_spread": -5.9
+    "home_elo": 1638.7,
+    "away_elo": 1529.3,
+    "home_win_prob": 0.6902,
+    "away_win_prob": 0.3098,
+    "home_spread": -5.0
   },
   {
     "game_id": "0022600491",
     "date": "2027-01-01",
     "home": "UTA",
     "away": "BOS",
-    "home_elo": 1374.7,
+    "home_elo": 1369.0,
     "away_elo": 1713.3,
-    "home_win_prob": 0.1806,
-    "away_win_prob": 0.8194,
-    "home_spread": 9.4
+    "home_win_prob": 0.1762,
+    "away_win_prob": 0.8238,
+    "home_spread": 9.6
+  },
+  {
+    "game_id": "0022600492",
+    "date": "2027-01-02",
+    "home": "CHA",
+    "away": "CLE",
+    "home_elo": 1498.3,
+    "away_elo": 1514.4,
+    "home_win_prob": 0.5382,
+    "away_win_prob": 0.4618,
+    "home_spread": -0.9
+  },
+  {
+    "game_id": "0022600493",
+    "date": "2027-01-02",
+    "home": "DEN",
+    "away": "NYK",
+    "home_elo": 1589.4,
+    "away_elo": 1573.2,
+    "home_win_prob": 0.5792,
+    "away_win_prob": 0.4208,
+    "home_spread": -2.0
+  },
+  {
+    "game_id": "0022600494",
+    "date": "2027-01-02",
+    "home": "IND",
+    "away": "MIN",
+    "home_elo": 1505.8,
+    "away_elo": 1586.6,
+    "home_win_prob": 0.4548,
+    "away_win_prob": 0.5452,
+    "home_spread": 1.1
+  },
+  {
+    "game_id": "0022600495",
+    "date": "2027-01-02",
+    "home": "NOP",
+    "away": "MIA",
+    "home_elo": 1318.5,
+    "away_elo": 1525.4,
+    "home_win_prob": 0.3031,
+    "away_win_prob": 0.6969,
+    "home_spread": 5.2
+  },
+  {
+    "game_id": "0022600496",
+    "date": "2027-01-02",
+    "home": "ATL",
+    "away": "DAL",
+    "home_elo": 1574.0,
+    "away_elo": 1529.3,
+    "home_win_prob": 0.6147,
+    "away_win_prob": 0.3853,
+    "home_spread": -2.9
+  },
+  {
+    "game_id": "0022600497",
+    "date": "2027-01-02",
+    "home": "CHI",
+    "away": "LAL",
+    "home_elo": 1467.1,
+    "away_elo": 1586.3,
+    "home_win_prob": 0.4063,
+    "away_win_prob": 0.5937,
+    "home_spread": 2.4
+  },
+  {
+    "game_id": "0022600498",
+    "date": "2027-01-02",
+    "home": "OKC",
+    "away": "UTA",
+    "home_elo": 1621.9,
+    "away_elo": 1369.0,
+    "home_win_prob": 0.8238,
+    "away_win_prob": 0.1762,
+    "home_spread": -9.6
+  },
+  {
+    "game_id": "0022600499",
+    "date": "2027-01-02",
+    "home": "GSW",
+    "away": "BKN",
+    "home_elo": 1458.3,
+    "away_elo": 1394.4,
+    "home_win_prob": 0.6378,
+    "away_win_prob": 0.3622,
+    "home_spread": -3.5
+  },
+  {
+    "game_id": "0022600500",
+    "date": "2027-01-02",
+    "home": "PHX",
+    "away": "SAC",
+    "home_elo": 1495.2,
+    "away_elo": 1285.0,
+    "home_win_prob": 0.7895,
+    "away_win_prob": 0.2105,
+    "home_spread": -8.2
+  },
+  {
+    "game_id": "0022600501",
+    "date": "2027-01-02",
+    "home": "POR",
+    "away": "BOS",
+    "home_elo": 1515.1,
+    "away_elo": 1713.3,
+    "home_win_prob": 0.3127,
+    "away_win_prob": 0.6873,
+    "home_spread": 4.9
   }
 ]
