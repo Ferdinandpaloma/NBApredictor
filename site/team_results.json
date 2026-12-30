@@ -1,19 +1,19 @@
 {
-  "built_at": "2026-12-28T23:01:14Z",
+  "built_at": "2026-12-29T23:11:06Z",
   "season": "2026-27",
   "record": {
-    "n": 478,
-    "correct": 310,
-    "hit": 0.6485,
-    "avg_p": 0.6756,
+    "n": 482,
+    "correct": 313,
+    "hit": 0.6494,
+    "avg_p": 0.6755,
     "by_conf": [
       {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 139,
-        "correct": 78,
-        "hit": 0.5612,
-        "avg_p": 0.5542
+        "n": 141,
+        "correct": 79,
+        "hit": 0.5603,
+        "avg_p": 0.5547
       },
       {
         "lo": 0.6,
@@ -26,9 +26,9 @@
       {
         "lo": 0.7,
         "hi": 0.8,
-        "n": 119,
-        "correct": 82,
-        "hit": 0.6891,
+        "n": 121,
+        "correct": 84,
+        "hit": 0.6942,
         "avg_p": 0.7485
       },
       {
@@ -42,6 +42,62 @@
     ]
   },
   "games": [
+    {
+      "game_id": "0022600461",
+      "date": "2026-12-28",
+      "season": "2026-27",
+      "home": "DEN",
+      "away": "MIN",
+      "home_pts": 101,
+      "away_pts": 113,
+      "home_spread": -2.0,
+      "pick": "DEN",
+      "p": 0.5782,
+      "winner": "MIN",
+      "correct": false
+    },
+    {
+      "game_id": "0022600460",
+      "date": "2026-12-28",
+      "season": "2026-27",
+      "home": "PHX",
+      "away": "GSW",
+      "home_pts": 110,
+      "away_pts": 107,
+      "home_spread": -2.5,
+      "pick": "PHX",
+      "p": 0.5995,
+      "winner": "PHX",
+      "correct": true
+    },
+    {
+      "game_id": "0022600459",
+      "date": "2026-12-28",
+      "season": "2026-27",
+      "home": "BOS",
+      "away": "CLE",
+      "home_pts": 134,
+      "away_pts": 120,
+      "home_spread": -7.7,
+      "pick": "BOS",
+      "p": 0.7755,
+      "winner": "BOS",
+      "correct": true
+    },
+    {
+      "game_id": "0022600458",
+      "date": "2026-12-28",
+      "season": "2026-27",
+      "home": "TOR",
+      "away": "NOP",
+      "home_pts": 108,
+      "away_pts": 95,
+      "home_spread": -6.2,
+      "pick": "TOR",
+      "p": 0.7299,
+      "winner": "TOR",
+      "correct": true
+    },
     {
       "game_id": "0022600457",
       "date": "2026-12-27",
