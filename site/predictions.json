@@ -1,16 +1,5 @@
 [
   {
-    "game_id": "0022600486",
-    "date": "2027-01-01",
-    "home": "WAS",
-    "away": "SAS",
-    "home_elo": 1338.8,
-    "away_elo": 1747.6,
-    "home_win_prob": 0.1329,
-    "away_win_prob": 0.8671,
-    "home_spread": 11.6
-  },
-  {
     "game_id": "0022600487",
     "date": "2027-01-01",
     "home": "DET",
